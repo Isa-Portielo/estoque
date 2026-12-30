@@ -21,6 +21,10 @@ const __dirname = dirname(__filename);
 app.use(express.static(join(__dirname, '/public')));
 app.set('views', join(__dirname, '/views'));
 
+app.get('/', (req, res) => {
+    res.redirect('/site');
+});
+
 // Rotas
 app.use(categoriaRoutes)
 app.use(fornecedorRoutes)
