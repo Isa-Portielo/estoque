@@ -31,7 +31,7 @@ app.use(fornecedorRoutes)
 app.use(produtoRoutes)
 app.use(registroRoutes)
 app.use(siteRoutes)
-app.use(routes)
+app.use('/admin', routes)
 app.listen(PORT, ()=>{
  console.log(
     `Servidor rodando em http://localhost:${PORT}`)
